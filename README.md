@@ -1,4 +1,5 @@
-# awesome-debrid [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+- [MIRA Player](https://miraplayer.tv) - Android TV, Google TV and web. Unified player for M3U, Xtream and debrid sources (TorBox, Real-Debrid, AllDebrid, Premiumize, Debrid-Link). AI recommendations, resume across devices, voice search. MIRA hosts no content.# awesome-debrid [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of debrid services and the apps tools and guides built around them for streaming and downloading.
 Dead parked or hijacked entries are struck through and dated.
